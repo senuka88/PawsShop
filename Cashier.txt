@@ -1,0 +1,4 @@
+
+Cashier1,1234,Jordan,Male
+Cashier2,12345,Natsuke,Female
+Cashier5,password,senukal,Male

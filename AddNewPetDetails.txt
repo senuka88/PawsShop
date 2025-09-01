@@ -1,0 +1,13 @@
+C002,Petdog,Available,2,2,500,Pet Toys
+C003,Cat,Available,4,4,700,Harnesses
+C004,Howl,Available,8,2,800,Food
+C005,Parrot,Available,9,4,200,Collars
+C006,Giraffe,Available,8,1,500,Cages
+C007,Hamster,Available,5,7,400,Grooming Products
+C008,Mouse,Available,3,2,900,Pet Toys
+C010,Horse,Available,6,1,1000,Harnesses
+C011,Worm,Available,4,3,500,Harnesses
+C012,Koala,Available,2,7,400,Collars
+C013,Monkey,Available,3,5,400,Pet Toys
+C015,Dog,Available,2,5,600,Pet Toys
+C099,cat,avaiable,3,65,700,Harnesses
